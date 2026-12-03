@@ -2,7 +2,25 @@
 
 Công cụ AI cho người chuẩn bị thông báo hoặc đăng ký website/app thương mại điện tử. Nhập tên website/app và mô tả chức năng. Công cụ trả về hướng thủ tục, từng chính sách, nội dung điền hồ sơ và danh sách dữ kiện cần xác nhận. Mỗi mục có nút sao chép.
 
-## Chạy thử
+## Dùng ngay trong Claude, Codex hoặc Antigravity
+
+Sao chép yêu cầu sau vào chat của công cụ bạn đang dùng:
+
+> Đọc skill tại https://github.com/dukeng2305/huong-dan-tmdt-viet-nam/blob/main/.agents/skills/ho-so-tmdt/SKILL.md và dùng nó để giúp mình chuẩn bị hồ sơ thương mại điện tử. Hãy bắt đầu bằng cách hỏi tên website/app và chức năng. Sau đó hỏi những thông tin còn thiếu, soạn từng chính sách và cho mình nội dung điền từng ô hồ sơ. Hãy làm ngay trong chat.
+
+Nếu chat không mở được GitHub, tải hoặc sao chép [SKILL.md](.agents/skills/ho-so-tmdt/SKILL.md) rồi gửi trực tiếp trong chat.
+
+### Dùng như skill trong dự án
+
+Mở hoặc clone repo như một thư mục dự án. Sau đó gọi skill:
+
+- Claude Code: `/ho-so-tmdt`. [Tài liệu Claude Code](https://code.claude.com/docs/en/skills)
+- Codex: `$ho-so-tmdt`. [Tài liệu Codex](https://learn.chatgpt.com/docs/build-skills)
+- Antigravity: `/ho-so-tmdt`. [Tài liệu Antigravity](https://antigravity.google/docs/skills)
+
+AI hỏi về mô hình trước, rồi chỉ hỏi thêm thông tin cần thiết. Phần trả lời gồm thủ tục phù hợp, bản nháp chính sách, nội dung điền từng ô và checklist trước khi nộp. Dùng qua chat không cần chạy Node.js hay cấu hình khóa OpenAI API của repo.
+
+## Chạy bản web cục bộ
 
 Cần Node.js 22 trở lên và một khóa OpenAI API. Tạo file `.env` tại thư mục dự án với nội dung sau, rồi thay giá trị mẫu bằng khóa của bạn:
 
